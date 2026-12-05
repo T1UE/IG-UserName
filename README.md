@@ -1,5 +1,7 @@
 # IG-UserName
 
+Tutorial : [YouTube](https://youtu.be/vxnZFNED2yA)
+
 A simple Bash-based Instagram username finder that generates random username combinations based on the length specified by the user.
 
 ## Features
