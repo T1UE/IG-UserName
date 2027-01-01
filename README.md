@@ -47,6 +47,8 @@ For example:
 
 The tool generates random username combinations according to your selected length.
 
+![Project Logo](image.png)
+
 ## Disclaimer
 
 This project is intended for educational purposes. Username availability results may not always be accurate or guaranteed.
